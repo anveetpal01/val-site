@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  --color-deep-pink: #ff1493;
+  --color-soft-pink: #ff69b4;
+  --color-light-pink: #ffb6c1;
+  --color-deep-red: #dc143c;
+  --color-soft-red: #ff4757;
+  --color-deep-purple: #8b008b;
+  --color-soft-purple: #9d4edd;
+  --color-gold: #ffd700;
+  --color-white: #ffffff;
+  
+  --gradient-romantic: linear-gradient(135deg, #1a0a1f 0%, #2d1b3d 25%, #3d1c47 50%, #4a1c5c 75%, #1a0a1f 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255, 105, 180, 0.2), rgba(220, 20, 60, 0.15));
+  --gradient-button-yes: linear-gradient(135deg, #ff1493, #ff4757);
+  --gradient-button-no: linear-gradient(135deg, #6c757d, #495057);
+  
+  --shadow-glow: 0 0 30px rgba(255, 20, 147, 0.4), 0 0 60px rgba(255, 20, 147, 0.2);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 40px rgba(255, 105, 180, 0.3);
+  
+  --font-romantic: 'Dancing Script', cursive;
+  --font-body: 'Outfit', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--gradient-romantic);
+  color: var(--color-white);
+  line-height: 1.6;
+}
+
+#root {
+  height: 100%;
+}
